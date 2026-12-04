@@ -61,6 +61,11 @@
         "vite": "^8.0.5",
         "vitest": "^4.1.11"
     },
+    "overrides": {
+        "@vitejs/devtools-vitest": {
+            "vitest": "^4.1.11"
+        }
+    },
     "peerDependencies": {
         "vite": "^8.0.0",
         "fontaine": "^0.8.0 || ^1.0.0"
