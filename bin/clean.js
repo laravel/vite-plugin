@@ -69,7 +69,7 @@ const main = () => {
         .filter(file => manifestAssets.findIndex(asset => asset.endsWith(`/${file.name}`)) === -1)
 
     if (orphanedAssets.length === 0) {
-        info(`No ophaned assets found.`)
+        info(`No orphaned assets found.`)
     } else {
         orphanedAssets.length === 1
             ? info(`[${orphanedAssets.length}] orphaned asset found.`)
