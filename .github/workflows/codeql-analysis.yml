@@ -13,10 +13,10 @@ name: codeql
 
 on:
   push:
-    branches: [ master ]
+    branches: [ '*.x' ]
   pull_request:
     # The branches below must be a subset of the branches above
-    branches: [ master ]
+    branches: [ '*.x' ]
   schedule:
     - cron: '44 23 * * 1'
 
@@ -27,6 +27,9 @@ jobs:
   analyze:
     name: Analyze
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      security-events: write
 
     strategy:
       fail-fast: false
