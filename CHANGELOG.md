@@ -1,23 +1,53 @@
 # Release Notes
 
-## [Unreleased](https://github.com/laravel/vite-plugin/compare/v3.2.1...3.x)
+## [Unreleased](https://github.com/laravel/vite-plugin/compare/v3.2.2...3.x)
+
+## [v3.2.2](https://github.com/laravel/vite-plugin/compare/v3.2.1...v3.2.2) - 2026-12-22
+
+### What's Changed
+
+* \[3.x\] Bump Vitest by [@joetannenbaum](https://github.com/joetannenbaum) in https://github.com/laravel/vite-plugin/pull/407
+* \[3.x\] Combine font formats sharing a unicode-range into a single [@font-face](https://github.com/font-face) rule by [@matteo-palazzo](https://github.com/matteo-palazzo) in https://github.com/laravel/vite-plugin/pull/406
+* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/vite-plugin/pull/408
+* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/vite-plugin/pull/410
+* Bump actions/setup-node from 7.1.0 to 7.2.0 in the github-actions group by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/vite-plugin/pull/413
+* Bump Vitest to v5 and drop Node 20 from CI by [@pushpak1300](https://github.com/pushpak1300) in https://github.com/laravel/vite-plugin/pull/412
+* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/vite-plugin/pull/415
+* \[3.x\] Allow Vitest to load the config in CI environments by [@MoogyG](https://github.com/MoogyG) in https://github.com/laravel/vite-plugin/pull/405
+* \[3.x\] Fix CodeQL workflow by [@joetannenbaum](https://github.com/joetannenbaum) in https://github.com/laravel/vite-plugin/pull/417
+* \[3.x\] Wait for tests before merging Dependabot PRs by [@joetannenbaum](https://github.com/joetannenbaum) in https://github.com/laravel/vite-plugin/pull/418
+* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/vite-plugin/pull/419
+* \[3.x\] Fix typo in the clean-orphaned-assets message by [@aljazmc](https://github.com/aljazmc) in https://github.com/laravel/vite-plugin/pull/416
+* \[3.x\] Strip the port from `APP_URL` when resolving the dev server host by [@imsvidskiy](https://github.com/imsvidskiy) in https://github.com/laravel/vite-plugin/pull/402
+* \[3.x\] Configure `server.ws` instead of the deprecated `server.hmr` options by [@tsangaris](https://github.com/tsangaris) in https://github.com/laravel/vite-plugin/pull/409
+* \[3.x\] Add Bosun config by [@joetannenbaum](https://github.com/joetannenbaum) in https://github.com/laravel/vite-plugin/pull/420
+
+### New Contributors
+
+* [@matteo-palazzo](https://github.com/matteo-palazzo) made their first contribution in https://github.com/laravel/vite-plugin/pull/406
+* [@MoogyG](https://github.com/MoogyG) made their first contribution in https://github.com/laravel/vite-plugin/pull/405
+* [@aljazmc](https://github.com/aljazmc) made their first contribution in https://github.com/laravel/vite-plugin/pull/416
+* [@imsvidskiy](https://github.com/imsvidskiy) made their first contribution in https://github.com/laravel/vite-plugin/pull/402
+* [@tsangaris](https://github.com/tsangaris) made their first contribution in https://github.com/laravel/vite-plugin/pull/409
+
+**Full Changelog**: https://github.com/laravel/vite-plugin/compare/v3.2.1...v3.2.2
 
 ## [v3.2.1](https://github.com/laravel/vite-plugin/compare/v3.2.0...v3.2.1) - 2026-11-04
 
 ### What's Changed
 
-* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/vite-plugin/pull/391
-* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/vite-plugin/pull/392
-* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/vite-plugin/pull/393
-* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/vite-plugin/pull/395
-* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/vite-plugin/pull/396
-* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/vite-plugin/pull/397
-* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/vite-plugin/pull/399
+* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/vite-plugin/pull/391
+* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/vite-plugin/pull/392
+* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/vite-plugin/pull/393
+* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/vite-plugin/pull/395
+* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/vite-plugin/pull/396
+* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/vite-plugin/pull/397
+* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/vite-plugin/pull/399
 * Remove security policy in favor of the org-wide default by [@pushpak1300](https://github.com/pushpak1300) in https://github.com/laravel/vite-plugin/pull/400
-* Bump the github-actions group with 4 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/vite-plugin/pull/401
-* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/vite-plugin/pull/403
-* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/vite-plugin/pull/404
-* [3.x] Allow fontaine v1 by [@intrepidws](https://github.com/intrepidws) in https://github.com/laravel/vite-plugin/pull/398
+* Bump the github-actions group with 4 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/vite-plugin/pull/401
+* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/vite-plugin/pull/403
+* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/vite-plugin/pull/404
+* \[3.x\] Allow fontaine v1 by [@intrepidws](https://github.com/intrepidws) in https://github.com/laravel/vite-plugin/pull/398
 
 ### New Contributors
 
@@ -28,9 +58,9 @@
 
 ## [v3.2.0](https://github.com/laravel/vite-plugin/compare/v3.1.3...v3.2.0) - 2026-08-11
 
-* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/vite-plugin/pull/384
-* Bump the github-actions group with 5 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/vite-plugin/pull/386
-* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/vite-plugin/pull/387
+* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/vite-plugin/pull/384
+* Bump the github-actions group with 5 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/vite-plugin/pull/386
+* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/vite-plugin/pull/387
 * Handle null addresses on dev server by [@adrum](https://github.com/adrum) in https://github.com/laravel/vite-plugin/pull/385
 * Prevent hot file cleanup when running Vitest by [@jessarcher](https://github.com/jessarcher) in https://github.com/laravel/vite-plugin/pull/388
 * Update package.json to mitigate high severities by [@JohnMica](https://github.com/JohnMica) in https://github.com/laravel/vite-plugin/pull/347
@@ -55,18 +85,18 @@
 * Pin GitHub Actions to commit SHAs and add Dependabot config by [@joetannenbaum](https://github.com/joetannenbaum) in https://github.com/laravel/vite-plugin/pull/355
 * GitHub Actions hardening by [@nunomaduro](https://github.com/nunomaduro) in https://github.com/laravel/vite-plugin/pull/362
 * Add Dependabot cooldown of 5 days by [@nunomaduro](https://github.com/nunomaduro) in https://github.com/laravel/vite-plugin/pull/363
-* Bump github/codeql-action from 3.35.4 to 4.36.0 in the github-actions group across 1 directory by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/vite-plugin/pull/358
+* Bump github/codeql-action from 3.35.4 to 4.36.0 in the github-actions group across 1 directory by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/vite-plugin/pull/358
 * Enable Dependabot auto-merge by [@nunomaduro](https://github.com/nunomaduro) in https://github.com/laravel/vite-plugin/pull/364
-* Bump the github-actions group with 2 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/vite-plugin/pull/367
-* Bump esbuild from 0.27.4 to 0.28.1 by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/vite-plugin/pull/376
-* [3.x] Sanitize variable font weight ranges in emitted asset filenames by [@naveentehrpariya](https://github.com/naveentehrpariya) in https://github.com/laravel/vite-plugin/pull/375
-* [3.x] Respect the resolved Vite base in generated font CSS URLs by [@naveentehrpariya](https://github.com/naveentehrpariya) in https://github.com/laravel/vite-plugin/pull/372
-* [3.x] Use spec-compliant format() keywords for ttf, otf, and eot fonts by [@naveentehrpariya](https://github.com/naveentehrpariya) in https://github.com/laravel/vite-plugin/pull/371
-* [3.x] Honor the subsets option for google and bunny providers by [@naveentehrpariya](https://github.com/naveentehrpariya) in https://github.com/laravel/vite-plugin/pull/374
-* [3.x] Warn when optimized font fallbacks cannot be generated by [@naveentehrpariya](https://github.com/naveentehrpariya) in https://github.com/laravel/vite-plugin/pull/373
-* [3.x] Small fix in v3 upgrade guide by [@gdebrauwer](https://github.com/gdebrauwer) in https://github.com/laravel/vite-plugin/pull/346
-* Bump actions/checkout from 6.0.3 to 7.0.0 in the github-actions group by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/vite-plugin/pull/381
-* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/vite-plugin/pull/382
+* Bump the github-actions group with 2 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/vite-plugin/pull/367
+* Bump esbuild from 0.27.4 to 0.28.1 by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/vite-plugin/pull/376
+* \[3.x\] Sanitize variable font weight ranges in emitted asset filenames by [@naveentehrpariya](https://github.com/naveentehrpariya) in https://github.com/laravel/vite-plugin/pull/375
+* \[3.x\] Respect the resolved Vite base in generated font CSS URLs by [@naveentehrpariya](https://github.com/naveentehrpariya) in https://github.com/laravel/vite-plugin/pull/372
+* \[3.x\] Use spec-compliant format() keywords for ttf, otf, and eot fonts by [@naveentehrpariya](https://github.com/naveentehrpariya) in https://github.com/laravel/vite-plugin/pull/371
+* \[3.x\] Honor the subsets option for google and bunny providers by [@naveentehrpariya](https://github.com/naveentehrpariya) in https://github.com/laravel/vite-plugin/pull/374
+* \[3.x\] Warn when optimized font fallbacks cannot be generated by [@naveentehrpariya](https://github.com/naveentehrpariya) in https://github.com/laravel/vite-plugin/pull/373
+* \[3.x\] Small fix in v3 upgrade guide by [@gdebrauwer](https://github.com/gdebrauwer) in https://github.com/laravel/vite-plugin/pull/346
+* Bump actions/checkout from 6.0.3 to 7.0.0 in the github-actions group by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/vite-plugin/pull/381
+* Bump the github-actions group with 3 updates by [@dependabot](https://github.com/dependabot)\[bot\] in https://github.com/laravel/vite-plugin/pull/382
 
 ### New Contributors
 
@@ -98,7 +128,7 @@
 
 ### What's Changed
 
-* [3.x] Add Vite 8 support by [@timacdonald](https://github.com/timacdonald) in https://github.com/laravel/vite-plugin/pull/342
+* \[3.x\] Add Vite 8 support by [@timacdonald](https://github.com/timacdonald) in https://github.com/laravel/vite-plugin/pull/342
 
 Please see the [upgrade guide](https://github.com/laravel/vite-plugin/blob/3.x/UPGRADE.md#2x-to-3x) for important upgrade steps.
 
@@ -107,7 +137,7 @@ Please see the [upgrade guide](https://github.com/laravel/vite-plugin/blob/3.x/U
 ## [v2.1.0](https://github.com/laravel/vite-plugin/compare/v2.0.1...v2.1.0) - 2026-01-20
 
 * fix: missing 2.0.0 release notes in changelog by [@james2doyle](https://github.com/james2doyle) in https://github.com/laravel/vite-plugin/pull/338
-* [2.x] Use vite export to future proof additional pattern changes by [@timacdonald](https://github.com/timacdonald) in https://github.com/laravel/vite-plugin/pull/339
+* \[2.x\] Use vite export to future proof additional pattern changes by [@timacdonald](https://github.com/timacdonald) in https://github.com/laravel/vite-plugin/pull/339
 
 ## [v2.0.1](https://github.com/laravel/vite-plugin/compare/v2.0.0...v2.0.1) - 2025-08-26
 
@@ -124,12 +154,12 @@ Please see the [upgrade guide](https://github.com/laravel/vite-plugin/blob/3.x/U
 
 ## [v1.2.0](https://github.com/laravel/vite-plugin/compare/v1.1.1...v1.2.0) - 2025-01-21
 
-* [1.x] Fix Invalid URL issue with Vite 6.0.9 by [@batinmustu](https://github.com/batinmustu) in https://github.com/laravel/vite-plugin/pull/317
-* [1.x] Add default CORS origins by [@timacdonald](https://github.com/timacdonald) in https://github.com/laravel/vite-plugin/pull/318
+* \[1.x\] Fix Invalid URL issue with Vite 6.0.9 by [@batinmustu](https://github.com/batinmustu) in https://github.com/laravel/vite-plugin/pull/317
+* \[1.x\] Add default CORS origins by [@timacdonald](https://github.com/timacdonald) in https://github.com/laravel/vite-plugin/pull/318
 
 ## [v1.1.1](https://github.com/laravel/vite-plugin/compare/v1.1.0...v1.1.1) - 2024-12-03
 
-* [1.1] Fix dependency issue with Vite 5 by [@jessarcher](https://github.com/jessarcher) in https://github.com/laravel/vite-plugin/pull/313
+* \[1.1\] Fix dependency issue with Vite 5 by [@jessarcher](https://github.com/jessarcher) in https://github.com/laravel/vite-plugin/pull/313
 
 ## [v1.1.0](https://github.com/laravel/vite-plugin/compare/v1.0.6...v1.1.0) - 2024-12-02
 
@@ -155,26 +185,26 @@ Please see the [upgrade guide](https://github.com/laravel/vite-plugin/blob/3.x/U
 
 ## [v1.0.2](https://github.com/laravel/vite-plugin/compare/v1.0.1...v1.0.2) - 2024-02-28
 
-* [1.x] Fix HMR issue when `resources/lang` directory doesn't exist and a symlink is present in the root directory by [@jessarcher](https://github.com/jessarcher) in https://github.com/laravel/vite-plugin/pull/285
+* \[1.x\] Fix HMR issue when `resources/lang` directory doesn't exist and a symlink is present in the root directory by [@jessarcher](https://github.com/jessarcher) in https://github.com/laravel/vite-plugin/pull/285
 
 ## [v1.0.1](https://github.com/laravel/vite-plugin/compare/v1.0.0...v1.0.1) - 2023-12-27
 
-* [1.x] Simpler conditional by [@Jubeki](https://github.com/Jubeki) in https://github.com/laravel/vite-plugin/pull/273
-* [1.x] Account for imported CSS files while cleaning by [@timacdonald](https://github.com/timacdonald) in https://github.com/laravel/vite-plugin/pull/275
-* [1.x] Fix exit error messages by [@timacdonald](https://github.com/timacdonald) in https://github.com/laravel/vite-plugin/pull/276
+* \[1.x\] Simpler conditional by [@Jubeki](https://github.com/Jubeki) in https://github.com/laravel/vite-plugin/pull/273
+* \[1.x\] Account for imported CSS files while cleaning by [@timacdonald](https://github.com/timacdonald) in https://github.com/laravel/vite-plugin/pull/275
+* \[1.x\] Fix exit error messages by [@timacdonald](https://github.com/timacdonald) in https://github.com/laravel/vite-plugin/pull/276
 
 ## [v1.0.0](https://github.com/laravel/vite-plugin/compare/v0.8.1...v1.0.0) - 2023-12-19
 
-* [1.0] Drop CJS build and export types first by [@benmccann](https://github.com/benmccann) in https://github.com/laravel/vite-plugin/pull/235
-* [1.x] Introduce `clean-orphaned-assets` binary by [@timacdonald](https://github.com/timacdonald) in https://github.com/laravel/vite-plugin/pull/251
-* [0.8.x] Respect vite server.origin in viteDevServerUrl by [@nurdism](https://github.com/nurdism) in https://github.com/laravel/vite-plugin/pull/255
-* [1.x] Vite 5 by [@timacdonald](https://github.com/timacdonald) in https://github.com/laravel/vite-plugin/pull/269
-* [0.8.x] Fallback pages by [@timacdonald](https://github.com/timacdonald) in https://github.com/laravel/vite-plugin/pull/271
-* [1.x] Auto detect Valet / Herd TLS certificates by [@timacdonald](https://github.com/timacdonald) in https://github.com/laravel/vite-plugin/pull/180
+* \[1.0\] Drop CJS build and export types first by [@benmccann](https://github.com/benmccann) in https://github.com/laravel/vite-plugin/pull/235
+* \[1.x\] Introduce `clean-orphaned-assets` binary by [@timacdonald](https://github.com/timacdonald) in https://github.com/laravel/vite-plugin/pull/251
+* \[0.8.x\] Respect vite server.origin in viteDevServerUrl by [@nurdism](https://github.com/nurdism) in https://github.com/laravel/vite-plugin/pull/255
+* \[1.x\] Vite 5 by [@timacdonald](https://github.com/timacdonald) in https://github.com/laravel/vite-plugin/pull/269
+* \[0.8.x\] Fallback pages by [@timacdonald](https://github.com/timacdonald) in https://github.com/laravel/vite-plugin/pull/271
+* \[1.x\] Auto detect Valet / Herd TLS certificates by [@timacdonald](https://github.com/timacdonald) in https://github.com/laravel/vite-plugin/pull/180
 
 ## [v0.8.1](https://github.com/laravel/vite-plugin/compare/v0.8.0...v0.8.1) - 2023-09-26
 
-- [0.8] Fix issue with `0.0.0.0` network resolution by [@timacdonald](https://github.com/timacdonald) in https://github.com/laravel/vite-plugin/pull/241
+- \[0.8\] Fix issue with `0.0.0.0` network resolution by [@timacdonald](https://github.com/timacdonald) in https://github.com/laravel/vite-plugin/pull/241
 - Upgrade vitest by [@sapphi-red](https://github.com/sapphi-red) in https://github.com/laravel/vite-plugin/pull/246
 
 ## [v0.8.0](https://github.com/laravel/vite-plugin/compare/v0.7.8...v0.8.0) - 2023-08-08
