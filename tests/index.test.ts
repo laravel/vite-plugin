@@ -482,7 +482,7 @@ describe('laravel-vite-plugin', () => {
         const config = plugin.config({ envDir: __dirname }, { command: 'serve', mode: 'development' })
 
         expect(config.server.host).toBe('example.test')
-        expect(config.server.hmr.host).toBe('example.test')
+        expect(config.server.ws.host).toBe('example.test')
 
         fs.rmSync(path.join(__dirname, '.env'))
     })
@@ -656,6 +656,33 @@ describe('secure dev server', () => {
 
         expect(warn).not.toHaveBeenCalledWith(expect.stringContaining('server.hmr'))
         expect(config.server.ws).toMatchObject({ host: 'example.test' })
+    })
+
+    it('keeps the detected websocket host when the user configures the server', async () => {
+        const config = await resolveConfig({
+            configFile: false,
+            logLevel: 'silent',
+            server: { host: '0.0.0.0' },
+            plugins: [laravel({ input: 'resources/js/app.js', refresh: true, detectTls: false })],
+        }, 'serve', 'development')
+
+        expect(config.server.host).toBe('0.0.0.0')
+        expect(config.server.ws).toMatchObject({ host: 'example.test' })
+    })
+
+    it('keeps the detected host for the hot file when the websocket server is disabled', async () => {
+        const warn = vi.spyOn(console, 'warn').mockImplementation(() => {})
+
+        const config = await resolveConfig({
+            configFile: false,
+            logLevel: 'silent',
+            server: { host: '0.0.0.0', ws: false },
+            plugins: [laravel({ input: 'resources/js/app.js', refresh: true, detectTls: false })],
+        }, 'serve', 'development')
+
+        expect(warn).not.toHaveBeenCalledWith(expect.stringContaining('server.hmr'))
+        expect(config.server.ws).toBe(false)
+        expect(config.server.hmr).toMatchObject({ host: 'example.test' })
     })
 })
 

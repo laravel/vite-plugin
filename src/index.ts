@@ -516,11 +516,16 @@ function resolveWebSocketServerConfig(userConfig: UserConfig, ws: { host: string
         }
     }
 
-    if (userConfig.server?.ws === false || userConfig.server?.hmr === false) {
+    if (userConfig.server?.hmr === false) {
         return {}
     }
 
     const userHmrConfig = typeof userConfig.server?.hmr === 'object' ? userConfig.server.hmr : {}
+
+    // The hot file still needs the host, and Vite doesn't warn about `server.hmr` when `server.ws` is disabled.
+    if (userConfig.server?.ws === false) {
+        return { hmr: { host: userHmrConfig.host ?? ws.host } }
+    }
 
     return {
         ws: {
