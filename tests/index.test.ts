@@ -25,6 +25,7 @@ vi.mock('fs', async () => {
 describe('laravel-vite-plugin', () => {
     afterEach(() => {
         vi.clearAllMocks()
+        vi.unstubAllEnvs()
     })
 
     it('handles missing configuration', () => {
@@ -308,6 +309,23 @@ describe('laravel-vite-plugin', () => {
         delete process.env.LARAVEL_SAIL
     })
 
+    it('prevents the Vite dev server from running in CI environments', () => {
+        vi.stubEnv('CI', 'true')
+        vi.stubEnv('VITEST', undefined)
+        vi.stubEnv('LARAVEL_BYPASS_ENV_CHECK', undefined)
+        const plugin = laravel('resources/js/app.js')[0]
+
+        expect(() => plugin.config({}, { command: 'serve', mode: 'development' })).toThrowError('You should not run the Vite HMR server in CI environments.')
+    })
+
+    it('allows Vitest to load the config in CI environments', () => {
+        vi.stubEnv('CI', 'true')
+        vi.stubEnv('LARAVEL_BYPASS_ENV_CHECK', undefined)
+        const plugin = laravel('resources/js/app.js')[0]
+
+        expect(() => plugin.config({}, { command: 'serve', mode: 'test' })).not.toThrow()
+    })
+
     it('prevents the Inertia helpers from being externalized', () => {
         /* eslint-disable @typescript-eslint/ban-ts-comment */
         const plugin = laravel('resources/js/app.js')[0]
@@ -451,6 +469,22 @@ describe('laravel-vite-plugin', () => {
             paths: ['another/to/watch/**'],
             config: { delay: 123 }
         })
+    })
+
+    it('resolves the server host from the APP_URL without the port', () => {
+        const certificate = path.join(__dirname, '__data__', 'dummy.ts')
+        fs.writeFileSync(path.join(__dirname, '.env'), `APP_URL=https://example.test:8000\nVITE_DEV_SERVER_KEY=${certificate}\nVITE_DEV_SERVER_CERT=${certificate}`)
+
+        const plugin = laravel({
+            input: 'resources/js/app.js',
+            detectTls: false,
+        })[0]
+        const config = plugin.config({ envDir: __dirname }, { command: 'serve', mode: 'development' })
+
+        expect(config.server.host).toBe('example.test')
+        expect(config.server.hmr.host).toBe('example.test')
+
+        fs.rmSync(path.join(__dirname, '.env'))
     })
 
     it('configures default cors.origin values', () => {

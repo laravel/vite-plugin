@@ -309,7 +309,7 @@ function resolveLaravelPlugin(pluginConfig: Required<PluginConfig>): LaravelPlug
  * Validate the command can run in the given environment.
  */
 function ensureCommandShouldRunInEnvironment(command: 'build'|'serve', env: Record<string, string>): void {
-    if (command === 'build' || env.LARAVEL_BYPASS_ENV_CHECK === '1') {
+    if (command === 'build' || env.LARAVEL_BYPASS_ENV_CHECK === '1' || typeof env.VITEST !== 'undefined') {
         return;
     }
 
@@ -635,7 +635,7 @@ function resolveEnvironmentServerConfig(env: Record<string, string>): {
 function resolveHostFromEnv(env: Record<string, string>): string|undefined
 {
     try {
-        return new URL(env.APP_URL).host
+        return new URL(env.APP_URL).hostname
     } catch {
         return
     }
