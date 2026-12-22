@@ -1,0 +1,4 @@
+{
+    "lockfile": "fresh",
+    "build": ["npm run build"]
+}
